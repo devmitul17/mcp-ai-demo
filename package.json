@@ -1,0 +1,30 @@
+{
+  "name": "ai-demo",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "description": "",
+  "dependencies": {
+    "@langchain/core": "^0.3.58",
+    "@langchain/langgraph": "^0.3.3",
+    "@langchain/mcp-adapters": "^0.5.2",
+    "@langchain/ollama": "^0.2.2",
+    "@modelcontextprotocol/sdk": "^1.12.3",
+    "body-parser": "^2.2.0",
+    "date-fns": "^4.1.0",
+    "dotenv": "^16.5.0",
+    "drizzle-orm": "^0.44.2",
+    "express": "^5.1.0",
+    "langfuse-langchain": "^3.37.4",
+    "nodemon": "^3.1.10",
+    "pg": "^8.16.0",
+    "zod": "^3.25.67"
+  }
+}
